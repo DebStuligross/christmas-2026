@@ -170,7 +170,7 @@ function enterCover(){if(!reduce){play();return}finish();$('replay').textContent
 const p=new URLSearchParams(location.hash.slice(1));
 const name=(p.get('to')||'Sample Friend').trim().slice(0,160)||'Sample Friend';
 const showAddress=(id,key)=>{const el=document.getElementById(id);const value=(p.get(key)||'').trim().slice(0,400);el.textContent=value;el.hidden=!value;};
-showAddress('returnAddress','returnAddress');
+
 showAddress('recipientAddress','address');
 const solo=p.get('from')==='Deb';
 const sender=solo?'Deb':'Deb & Joe';
